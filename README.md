@@ -70,7 +70,16 @@ This GitHub is where I document what I am building, learning, and experimenting 
 
 ### Featured Projects
 
-🚧 Currently Building 🚧
+🐍 **[Python IT Automation](https://github.com/Bandrews151/Python-IT-Automation)**
+
+A collection of practical Python utilities focused on IT support, system administration, network diagnostics, and troubleshooting.
+
+- Network diagnostics: TCP port scanning, DNS lookups, ping testing, and IP validation.
+- System administration: Process monitoring, disk usage monitoring, and system information.
+- Log analysis: Log parsing, severity filtering, keyword searches, and report generation.
+- Security utilities: Cryptographically secure password generation.
+
+**Stack:** Python, psutil, Linux, Git
 
 ### Currently Learning
 

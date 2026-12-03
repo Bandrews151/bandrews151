@@ -22,13 +22,13 @@ This GitHub is where I document what I am building, learning, and experimenting 
 
 **Operating Systems and Virtualization**
 - Linux (Ubuntu-based distros, Kali, Parrot OS, Arch, Gentoo)
-- Virtualbox
+- VirtualBox
 - Docker
 - Windows
-- MacOS (Working Knowledge)
+- macOS (Working Knowledge)
 
 **Networking and Infrastructure**
-- Networking (TCP/IP, DNS, DHCP, VLANS, VPNs, Routing, Switching, Firewalls/ACLs, NAT, IP Addressing, and Subnetting)
+- Networking (TCP/IP, DNS, DHCP, VLANs, VPNs, Routing, Switching, Firewalls/ACLs, NAT, IP Addressing, and Subnetting)
 - GNS3
 - REST APIs
 
@@ -45,11 +45,11 @@ This GitHub is where I document what I am building, learning, and experimenting 
 - Microsoft Azure
 
 **Development and Collaboration**
-- Git and Github
+- Git and GitHub
 - GitLab
 - VS Code
 - Android Studio
-- JDAx
+- JDAX
 - IntelliJ IDEA
 
 **Enterprise Platforms**
@@ -83,7 +83,7 @@ A collection of practical Python utilities focused on IT support, system adminis
 
 #### 🚧 In Progress
 
-- **[BlackVector](https://github.com/Bandrews151/BlackVector)** — A Python-based Linux host intrusion detection and security monitoring platform. Designed to monitor system activity, authentication events, network activity, and file integrity while providing configurable security detections and centralized event storage.
+- **[BlackVector](https://github.com/Bandrews151/BlackVector)** — A Python-based Linux host intrusion detection and security monitoring platform designed to collect and analyze system telemetry, monitor file integrity, track authentication activity, and identify potentially suspicious behavior through configurable detection rules.
 
   - **Stack:** Python, SQLite, YAML, pytest
   - **Current Development:** Configuration management, database architecture, and system event repository.
@@ -92,7 +92,7 @@ A collection of practical Python utilities focused on IT support, system adminis
 
 ### Currently Learning
 
-- Python automation
+- Python automation and software development
 - Cloud infrastructure and security
-- Linux administration
-- Cybersecurity (CySA+, PenTest+, SSCP)
+- Linux administration and security engineering
+- Security operations and threat detection (CySA+ > PenTest+ > SSCP)

@@ -81,6 +81,15 @@ A collection of practical Python utilities focused on IT support, system adminis
 
 **Stack:** Python, psutil, Linux, Git
 
+#### 🚧 In Progress
+
+- **[BlackVector](https://github.com/Bandrews151/BlackVector)** — A Python-based Linux host intrusion detection and security monitoring platform. Designed to monitor system activity, authentication events, network activity, and file integrity while providing configurable security detections and centralized event storage.
+
+  - **Stack:** Python, SQLite, YAML, pytest
+  - **Current Development:** Configuration management, database architecture, and system event repository.
+  - **Focus:** Linux security monitoring, host-based intrusion detection, and security automation.
+
+
 ### Currently Learning
 
 - Python automation

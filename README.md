@@ -5,7 +5,7 @@
 I am an IT professional with experience in software support, AI model training, systems administration, and technical troubleshooting. I enjoy figuring out how things work, breaking them, fixing them, and occasionally asking myself why I decided to do that in the first place.
 I am currently expanding my skills in Python automation, Linux, Cloud infrastructure and security, and cybersecurity while building hands-on projects and homelab environments along the way. 
 
-This GitHub is where I document what I am building, learning, and experimenting with. 
+This GitHub serves as a place to document my projects, technical interests, and continued development.
 
 ### Certifications
 
@@ -55,7 +55,7 @@ This GitHub is where I document what I am building, learning, and experimenting 
 **Enterprise Platforms**
 - CRM Software (Salesforce and on-premise)
 - EHR/ePCR platforms
-- Various Insurance platforms
+- Insurance technology platforms.
 - Genesys Cloud/VoIP
 - NICE Webstation
 
@@ -86,13 +86,13 @@ A collection of practical Python utilities focused on IT support, system adminis
 - **[BlackVector](https://github.com/Bandrews151/BlackVector)** — A Python-based Linux host intrusion detection and security monitoring platform designed to collect and analyze system telemetry, monitor file integrity, track authentication activity, and identify potentially suspicious behavior through configurable detection rules.
 
   - **Stack:** Python, SQLite, YAML, pytest
-  - **Current Development:** Configuration management, database architecture, and system event repository.
+  - **Current Development:** Configuration management, database architecture, and repository development.
   - **Focus:** Linux security monitoring, host-based intrusion detection, and security automation.
 
 
 ### Currently Learning
 
 - Python automation and software development
-- Cloud infrastructure and security
+- Cloud infrastructure, administration, and security.
 - Linux administration and security engineering
 - Security operations and threat detection (CySA+ → PenTest+ → SSCP)

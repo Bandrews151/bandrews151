@@ -70,7 +70,7 @@ This GitHub is where I document what I am building, learning, and experimenting 
 
 ### Featured Projects
 
-🐍 **[Python IT Automation](https://github.com/Bandrews151/Python-IT-Automation)**
+**[Python IT Automation](https://github.com/Bandrews151/Python-IT-Automation)**
 
 A collection of practical Python utilities focused on IT support, system administration, network diagnostics, and troubleshooting.
 
@@ -81,7 +81,7 @@ A collection of practical Python utilities focused on IT support, system adminis
 
 **Stack:** Python, psutil, Linux, Git
 
-#### 🚧 In Progress
+#### In Progress
 
 - **[BlackVector](https://github.com/Bandrews151/BlackVector)** — A Python-based Linux host intrusion detection and security monitoring platform designed to collect and analyze system telemetry, monitor file integrity, track authentication activity, and identify potentially suspicious behavior through configurable detection rules.
 
@@ -95,4 +95,4 @@ A collection of practical Python utilities focused on IT support, system adminis
 - Python automation and software development
 - Cloud infrastructure and security
 - Linux administration and security engineering
-- Security operations and threat detection (CySA+ > PenTest+ > SSCP)
+- Security operations and threat detection (CySA+ → PenTest+ → SSCP)

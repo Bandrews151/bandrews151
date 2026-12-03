@@ -55,7 +55,7 @@ This GitHub serves as a place to document my projects, technical interests, and 
 **Enterprise Platforms**
 - CRM Software (Salesforce and on-premise)
 - EHR/ePCR platforms
-- Insurance technology platforms.
+- Insurance technology platforms
 - Genesys Cloud/VoIP
 - NICE Webstation
 
@@ -81,7 +81,7 @@ A collection of practical Python utilities focused on IT support, system adminis
 
 **Stack:** Python, psutil, Linux, Git
 
-#### In Progress
+#### Projects in Progress
 
 - **[BlackVector](https://github.com/Bandrews151/BlackVector)** — A Python-based Linux host intrusion detection and security monitoring platform designed to collect and analyze system telemetry, monitor file integrity, track authentication activity, and identify potentially suspicious behavior through configurable detection rules.
 
@@ -93,6 +93,6 @@ A collection of practical Python utilities focused on IT support, system adminis
 ### Currently Learning
 
 - Python automation and software development
-- Cloud infrastructure, administration, and security.
+- Cloud infrastructure, administration, and security
 - Linux administration and security engineering
 - Security operations and threat detection (CySA+ → PenTest+ → SSCP)
